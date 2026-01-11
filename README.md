@@ -22,8 +22,8 @@ Includes smooth animations, destructible shields, UFO bonus enemy, highscore tra
 
 ---
 
-## 📷 Screenshots / Preview
-*(Add screenshots or gameplay GIFs here)*
+## 📽️ Video Gameplay
+https://github.com/bilalxfaisal/SpaceInvaders/releases/tag/v1.0
 
 ---
 
