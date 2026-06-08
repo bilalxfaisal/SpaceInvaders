@@ -24,6 +24,7 @@ Includes smooth animations, destructible shields, UFO bonus enemy, highscore tra
 
 ## 📽️ Video Gameplay
 Click the link below to check the gameplay!
+
 https://youtu.be/50sy6Zrmryc
 
 ---
